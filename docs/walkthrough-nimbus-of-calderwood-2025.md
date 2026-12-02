@@ -1,7 +1,8 @@
 # Walkthrough: nimbus-of-calderwood-2025
 
 My own ASC 606 pass over this contract, done by hand before reading the tool
-memo. I timed both.
+memo or the gold. The times below were estimated when I wrote this up; neither
+pass was timed with a clock.
 
 ## The contract in two lines
 
@@ -38,7 +39,7 @@ service. Read the other way, what the customer actually bought is a
 configured platform and the two move together. I would not sign off one or
 two obligations without discussing that sentence, so for me the
 distinctness of the platform and implementation is genuinely uncertain.
-(Spoiler from the gold: it says the same.)
+(Added while writing this up, after the blind pass: the gold says the same.)
 
 ## Step 3, transaction price
 
@@ -114,11 +115,13 @@ been made silently, the wrong way for a reviewer to find out. Its
 `material_right` and `ssp_not_observable` flags were well grounded and
 matched my reading.
 
-## Time
+## Estimated time, not a timed comparison
 
 - By hand, reading the PDF and working through the five steps with notes:
-  about 50 minutes.
+  approximately 50 minutes, estimated when writing this up.
 - Reading the tool memo and extracting the same conclusions from it:
-  about 10 minutes.
+  approximately 10 minutes, estimated when writing this up.
 
-Contract read before memo, on 28 October 2026.
+Contract read before memo and gold, on 28 October 2026. No stopwatch was used;
+these figures are not measurements. A separate timed pass and contemporaneous
+paper-note evidence have not been added.
