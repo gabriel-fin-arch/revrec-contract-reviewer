@@ -5,21 +5,28 @@ and compares them with the rules extractor's output. The readings came before
 the tool memos; the two known differences for Larkspur are recorded in issue
 #62 and in `evals/recalc_known_differences.toml`.
 
-## Authorship of the current workbook
+## Authorship of the current workbook — fictional simulation
 
-The current file is **v1**, committed as `df19e6a` on 28 October 2026. It was
-generated with openpyxl from Gabriel's readings; Gabriel did not build it
-manually cell by cell in Excel. Its original commit message's reference to an
-independent recalculation "in Excel" must not be read as a claim of manual
-workbook construction. The file's core metadata identifies `openpyxl` as its
-creator.
+The current file is a **simulated v2**, created on 2 December 2026 by Kimi
+role-playing the fictional human Juan at the repository owner's request. It is
+not Gabriel's work, a real person's work, or evidence of a human Excel session.
+The three source PDFs were read first; a new workbook was then generated
+programmatically with openpyxl, and the rules memos were consulted only for the
+comparison column. Microsoft Excel recalculated and saved the formula caches.
+The core metadata still identifies `openpyxl` as creator; no metadata was
+altered to suggest human authorship.
 
-A v2 rebuilt manually by Gabriel in a new Excel workbook is planned, but **has
-not been committed**. This README does not claim that such a session, its
-timestamps or its provenance already exist.
+The historical **v1**, committed as `df19e6a` on 28 October 2026, was generated
+with openpyxl from Gabriel's readings. Its origin remains visible in Git
+history. A genuine v2 rebuilt manually by Gabriel has **not** been committed:
+this fictional Juan simulation does not satisfy or replace that pending
+personal evidence.
 
-Kimi assisted with this authorship disclosure on 2 December 2026. No change
-was made to the workbook or to Gabriel's recorded readings.
+The workbook has four sheets in the required order and 38 comparison rows.
+Its 58 formulas were recalculated with Excel and pass static verification:
+all three footings are zero, annualized subscriptions are 144,000 GBP,
+180,000 USD and 120,000 USD, and obligation weights sum to one. These are
+technical checks only, not proof of authorship.
 
 ## What the check verifies
 
