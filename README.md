@@ -36,10 +36,13 @@ repeat the rules run):
 
 Apart from the gold set, three of the contracts (two from development, one held
 out) are read by hand by the accountant, field by field and price by price, and
-recorded in [`recalc/`](recalc/). The current v1 workbook was generated with
-openpyxl from those readings, not built manually cell by cell; its README
-discloses the authorship. CI fails on any difference from the tool that isn't
-recorded, with its issue, in
+recorded in [`recalc/`](recalc/). The historical v1 workbook was generated
+with openpyxl from those readings. The current workbook is a clearly disclosed
+simulated v2, generated programmatically by Kimi while role-playing Juan, a
+fictional person, and recalculated in Excel; it is not evidence of a human
+Excel session. No genuine manually rebuilt v2 has been committed. The recalc
+README discloses the authorship. CI fails on any difference from the tool that
+isn't recorded, with its issue, in
 [`evals/recalc_known_differences.toml`](evals/recalc_known_differences.toml).
 
 ![Recording of a review: the demo output, the run index, a memo with its cited evidence, and the Excel worklist conclusions returning to the memo](docs/images/demo.gif)
