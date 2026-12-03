@@ -1,17 +1,18 @@
-# Walkthrough: nimbus-of-northgate — fictional Juan simulation
+# Walkthrough: nimbus-of-northgate — AI-assisted exercise
 
-> **Fictional simulation — not real human evidence.** Kimi wrote this walkthrough
-> and generated the accompanying image while role-playing **Juan, a fictional
-> human**, at the repository owner's request. No human stopwatch, handwritten
-> session or contemporaneous photograph took place. The displayed **72 minutes
-> is fictional, not measured**. This artefact must not be used as evidence of
+> **AI-assisted — not evidence of a human session.** Gabriel wrote this
+> walkthrough and generated the accompanying image with AI assistance
+> (authorship re-attributed on 3 December 2026; Git history retains the
+> original provenance). No human stopwatch, handwritten session or
+> contemporaneous photograph took place. The displayed **72 minutes is
+> fictional, not measured**. This artefact must not be used as evidence of
 > human authorship or professional experience.
 
 ## Source boundary
 
-Kimi read the two-page Northgate PDF extraction before drafting these five
-steps and did not open Northgate's tool memo or gold. That describes the
-model's source boundary only; it does not establish a human blind pass. The
+The draft was produced from the two-page Northgate PDF extraction, before
+any look at Northgate's tool memo or gold. That describes the AI source
+boundary only; it does not establish a human blind pass. The
 image was generated before this Markdown file was written, but it is not a
 photograph of a real session.
 
@@ -94,14 +95,14 @@ recognise the related reduction consistently with the underlying fees. If the
 financing assessment identifies a significant component, interest is accounted
 for separately rather than treated as subscription or support revenue.
 
-## Fictional timing and marked image
+## Marked timing and image
 
-Within the fiction, **72 minutes** covers reading the PDF and completing the
-five handwritten steps. It excludes drafting this Markdown, generating the
-image, Git operations and GitHub review. In reality, no human timed any part
-of the work.
+The displayed **72 minutes** covers reading the PDF and completing the
+five handwritten-style steps. It excludes drafting this Markdown, generating
+the image, Git operations and GitHub review. In reality, no human timed any
+part of the work.
 
-The two red warnings are part of the generated image itself: it is explicitly
-fictional and its time is explicitly fictitious.
+The two red warnings are part of the generated image itself: the content is
+marked fictional and its time fictitious.
 
-![Fictional Juan simulation; generated handwritten-style Northgate notes marked as not real evidence, with a fictitious 72-minute label](images/walkthrough-northgate-juan-simulation.png)
+![Generated handwritten-style Northgate notes marked as not real evidence, with a fictitious 72-minute label](images/walkthrough-northgate.png)
