@@ -102,7 +102,7 @@ five handwritten-style steps. It excludes drafting this Markdown, generating
 the image, Git operations and GitHub review. In reality, no human timed any
 part of the work.
 
-The two red warnings are part of the generated image itself: the content is
-marked fictional and its time fictitious.
+The two red warnings are part of the generated image itself: the notes are
+marked as AI-generated, not real evidence, and the 72 minutes as fictitious.
 
 ![Generated handwritten-style Northgate notes marked as not real evidence, with a fictitious 72-minute label](images/walkthrough-northgate.png)
