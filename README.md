@@ -38,9 +38,8 @@ Apart from the gold set, three of the contracts (two from development, one held
 out) are read by hand by the accountant, field by field and price by price, and
 recorded in [`recalc/`](recalc/). The historical v1 workbook was generated
 with openpyxl from those readings. The current workbook is a clearly disclosed
-simulated v2, generated programmatically by Kimi while role-playing Juan, a
-fictional person, and recalculated in Excel; it is not evidence of a human
-Excel session. No genuine manually rebuilt v2 has been committed. The recalc
+v2, generated programmatically by Gabriel with AI assistance and recalculated
+in Excel; it is not evidence of a human Excel session. No genuine manually rebuilt v2 has been committed. The recalc
 README discloses the authorship. CI fails on any difference from the tool that
 isn't recorded, with its issue, in
 [`evals/recalc_known_differences.toml`](evals/recalc_known_differences.toml).
