@@ -407,3 +407,5 @@ works under:
 ## License
 
 MIT.
+
+Author of the business case, publication date note and October review comments: Gabriel S.

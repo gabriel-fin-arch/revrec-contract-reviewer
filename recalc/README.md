@@ -1,5 +1,7 @@
 # recalc/ — independent readings, disclosed authorship
 
+Author of the underlying contract readings: Gabriel S.
+
 `rr_recalc.xlsx` records Gabriel's independent readings of three source PDFs
 and compares them with the rules extractor's output. The readings came before
 the tool memos; the two known differences for Larkspur are recorded in issue
