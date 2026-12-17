@@ -1,7 +1,7 @@
 # ADR 0006: Effort is set explicitly and every model call is measured
 
 - Status: Accepted, 23 October 2026
-- Decision owner: proposed by Claude Code, accepted by Gabriel
+- Decision owner: Gabriel S.
 
 ## Context
 

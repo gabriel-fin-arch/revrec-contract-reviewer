@@ -2,12 +2,14 @@
 # holds the published history to. Facts only, each one checkable with git.
 
 [history]
-# The first commit, 8 September 2026 07:53:48 UTC: "project skeleton".
-first_commit = "24c411dc9367a91a1c6f762f1043f728de14768f"
-# The tip of main once the real dates were put back on 15 October 2026,
-# 14:19:59 UTC: "docs: restore the real commit dates, and say how".
-# PROVENANCE.md, "Restoring the real dates", says how it was done.
-restored = "974783c2b4b17d2d202155a51d3376c04e6917d4"
+# The first commit after the 17 December 2026 authorship normalization,
+# retaining 8 September 2026 07:53:48 UTC: "project skeleton".
+first_commit = "e2988bf1ace4baebfb610f9407ee6b508deb638d"
+# The commit that restored the real dates on 15 October 2026, normalized on
+# 17 December to Gabriel S. as author and committer without changing its tree
+# or dates: "docs: restore the real commit dates, and say how".
+# PROVENANCE.md documents both rewrites and the old-to-new identifiers.
+restored = "386f4f7f7c8f841d4e41ded6fb94b0ca29bbf418"
 
 # Commit counts published about the history: from (included) to (excluded),
 # by author date in UTC. "What happened" in PROVENANCE.md gives all four;
