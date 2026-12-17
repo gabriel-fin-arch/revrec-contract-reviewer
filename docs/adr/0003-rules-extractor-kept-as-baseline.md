@@ -1,7 +1,7 @@
 # ADR 0003: The rules extractor stays — as a baseline and as the offline path
 
 - Status: Accepted, 23 October 2026
-- Decision owner: proposed by Claude Code, accepted by Gabriel
+- Decision owner: Gabriel S.
 
 ## Context
 

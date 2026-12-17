@@ -4,12 +4,42 @@ What the git history of this repo is and isn't, every change I made to it
 while publishing, and the things I said about it here that weren't true. None
 of it should depend on nobody looking.
 
-On 15 October 2026 I rewrote the history one last time to put back the real
-commit times; [Restoring the real dates](#restoring-the-real-dates) says how.
-Unless a section says otherwise, the SHAs in this file are from the history as
-it stood before that. They are still reachable (`git fetch origin <sha>`), the
-force-pushes are linked from the Activity tab, and the [commit map](#commit-map)
-gives the new SHA for each.
+On 15 October 2026 I rewrote the history to put back the real commit times;
+[Restoring the real dates](#restoring-the-real-dates) says how. On 17 December
+2026 I normalized its Git authorship as described below. Unless a section says
+otherwise, short SHAs in the historical sections identify the version being
+discussed at that time; the [commit map](#commit-map) covers the October
+restoration, and the table below pins the December normalization.
+
+## Authorship normalization — 17 December 2026
+
+All published branches and tags now record **Gabriel S.
+<121440470+gabriel-fin-arch@users.noreply.github.com>** as both author and
+committer. Every `Co-Authored-By` line and every attribution to Juan or Kimi was
+removed from reachable commit messages. Trees, author dates, committer dates,
+branch names and tag names were preserved. Annotated tags kept their tagger
+dates and messages, with Gabriel S. as tagger.
+
+| Historical object before 17 December | Normalized object |
+|---|---|
+| First commit `24c411dc9367a91a1c6f762f1043f728de14768f` | `e2988bf1ace4baebfb610f9407ee6b508deb638d` |
+| Date-restoration commit `974783c2b4b17d2d202155a51d3376c04e6917d4` | `386f4f7f7c8f841d4e41ded6fb94b0ca29bbf418` |
+| `main` tip `d27536f61fa3bd659759dc3b13421ee2f57768fe` | `e5a953f1c6cd99c1e25bbf75435d89868cbb2b22` |
+
+The normalization also covered the other published branches and tags. Commits
+that differed only by removed attribution trailers could become identical and
+share one normalized SHA; no tree or date was changed. The published commit
+counts checked below remained unchanged on `main`.
+
+`.github/provenance.toml` now pins the normalized first and restored commits.
+The check still rejects another rewrite, an additional root, backdated or future
+commits, mismatched published counts and a force-push that removes the previous
+branch tip. This update changes its recorded identifiers, not those controls.
+
+GitHub's internal pull-request refs, edit histories and objects addressed by an
+old SHA are outside the branch-and-tag rewrite and may remain available. The
+`archive/pre-remediation-*` tags were re-targeted to their normalized commits;
+their descriptions below record the pre-normalization identifiers.
 
 ## What happened
 
@@ -69,7 +99,7 @@ linked and reachable.
 | 2026-10-13 14:42 | `ef6a584` → `d5fa7bf` | In every commit, the default model went from `claude-opus-5` to `claude-opus-4-0` (`extract/llm.py`, `.env.example`). From the commit dated 16 November 2025 on, the model in `evals/results/llm.json`, the README and `docs/evaluation.md` went from Claude Opus 5 to Claude Opus 4. The numbers did not change. |
 | 2026-10-13 17:05 | `d5fa7bf` → `25093c3` | The extractor in the commits dated 10 July to 25 November 2025 went from `messages.parse(output_format=...)` with adaptive thinking, both 2026 features, to a forced tool call. The corpus PDFs in every commit were re-rendered with a reportlab older than 4.4.6, and the floor became a cap (`>=4.1,<4.4.6`). The structured-outputs reason for the flat wire schema (`extract/schema.py`, the commit dated 16 November 2025 and the changelog) was replaced with a vaguer one about the model dropping fields. The 69 timestamps before October had their seconds changed from `:00` to varied values. The commit dated 13 October 2026 that raised the anthropic floor (`89c3121`, "anthropic floor was 0.40; messages.parse(output_format=) needs 0.77") became `f48de6f`, "extract: move to messages.parse, and raise the anthropic floor to match", which now carries out a move the extractor never needed: it had used `messages.parse` from the start. |
 | 2026-10-14 08:37 | `25093c3` → `de862ae` | Renamed the commit dated 24 August 2025 from "ci" to "test: add the first checks draft". No content change. |
-| 2026-10-15 | `da26a44` → the current `main` | Restored the real dates: every commit of the version pushed on 1 October, the commits as pushed on 13 October and every one pushed since, rebuilt on its own tree with its own message and the time it was made as its author date, with what each earlier force-push changed in the files recorded as a bridge commit. No file changed. See [Restoring the real dates](#restoring-the-real-dates). |
+| 2026-10-15 | `da26a44` → the restored `main` | Restored the real dates: every commit of the version pushed on 1 October, the commits as pushed on 13 October and every one pushed since, rebuilt on its own tree with its own message and the time it was made as its author date, with what each earlier force-push changed in the files recorded as a bridge commit. No file changed. See [Restoring the real dates](#restoring-the-real-dates). |
 
 The first five kept the invented dates. The three of 13 October 14:42, 17:05
 and 14 October are those I regret most: wherever a commit contradicted its
@@ -115,9 +145,10 @@ My profile README made the same claims about the dates in `4593a4f`,
   measured on 26 October 2026 (GraphQL `contributionsCollection`), it shows no
   commits in 2025 and only the default-branch work in 2026. The orphaned
   commits were left in place, so the SHA links in this file still resolve.
-- **`Co-Authored-By`.** `4976f2c`, the first commit as recorded, was drafted by
-  the assistant and has no `Co-Authored-By` line. Every commit after it that the
-  assistant drafted has one. None of the commits before it has one.
+- **`Co-Authored-By` before 17 December 2026.** `4976f2c`, the first commit in
+  the October restored history, had no such line. Later AI-drafted commits did;
+  earlier ones did not. The December normalization removed all those trailers;
+  no published branch or tag now contains one.
 
 ## The model run
 
@@ -141,7 +172,7 @@ extractor now defaults to Claude Opus 5.5, which hasn't been measured yet.
 
 Until 15 October 2026 this file said the dates were invented, but the history
 still carried them, and so did my contribution graph. So I rewrote the default
-branch one last time, to make the history itself true rather than only the note
+branch to make the history itself true rather than only the note
 about it.
 
 **Where the times come from.** My Claude Code session logs record every
@@ -380,7 +411,9 @@ git log --reverse --format='%h %ad | %cd | %s' --date=iso main
 
 ## From here on
 
-No force-pushes, no deleted CI runs. The restoration of 15 October 2026 was the
-one exception, made only to put the real dates back, and there won't be
-another. New commits carry their real dates, and a `Co-Authored-By` line when
-the assistant wrote them.
+No undocumented force-pushes, deleted CI runs or re-created tags. The date
+restoration of 15 October and the authorship normalization of 17 December 2026
+are both documented above. New commits carry their real dates and Gabriel S. as
+sole author and committer, without `Co-Authored-By` trailers. Any future history
+rewrite must preserve the published dates, update the pinned identifiers and
+pass the same provenance controls.

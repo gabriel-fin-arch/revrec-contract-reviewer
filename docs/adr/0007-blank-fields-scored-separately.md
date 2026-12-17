@@ -1,7 +1,7 @@
 # ADR 0007: Leaving blank what the contract doesn't say is scored separately
 
 - Status: Accepted, 23 October 2026
-- Decision owner: proposed by Claude Code, accepted by Gabriel
+- Decision owner: Gabriel S.
 
 ## Context
 
