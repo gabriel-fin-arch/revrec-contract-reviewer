@@ -1,5 +1,7 @@
 # The business case, from the desk that would use it
 
+Author: Gabriel S.
+
 A scope note first: I do not review contracts under ASC 606. That work
 sits with the local teams and revenue accounting. What reaches my desk
 in consolidation is the shadow those contracts leave behind — so this
