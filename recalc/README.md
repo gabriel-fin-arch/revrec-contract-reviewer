@@ -15,8 +15,9 @@ Excel session.
 The three source PDFs were read first; a new workbook was then generated
 programmatically with openpyxl, and the rules memos were consulted only for the
 comparison column. Microsoft Excel recalculated and saved the formula caches.
-The core metadata still identifies `openpyxl` as creator; no metadata was
-altered to suggest human authorship.
+The workbook was generated with openpyxl. Its Excel Author field was updated
+to Gabriel S. in [PR #82](https://github.com/gabriel-fin-arch/revrec-contract-reviewer/pull/82).
+The update left the worksheets, formulas and cached results unchanged.
 
 The historical **v1**, committed as `df19e6a` on 28 October 2026, was generated
 with openpyxl from Gabriel's readings. Its origin remains visible in Git
