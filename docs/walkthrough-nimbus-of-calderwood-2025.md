@@ -1,5 +1,7 @@
 # Walkthrough: nimbus-of-calderwood-2025
 
+Author: Gabriel S.
+
 My own ASC 606 pass over this contract, done by hand before reading the tool
 memo or the gold. The times below were estimated when I wrote this up; neither
 pass was timed with a clock.
