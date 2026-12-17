@@ -390,18 +390,18 @@ Stated plainly, because an honest scope is more credible than an inflated one.
 
 ## How I built this
 
-With an AI coding assistant (Claude Code). The domain calls are mine: what
-each contract in the corpus has to exercise, the eight judgments and why each
-one stays with a person, "no citation, no field", three field states instead
-of a confidence score, and how the evaluation is scored, silence included.
-I worked them out in design notes I drafted with the help of an AI chat as
-the build started. Claude Code wrote the code and the tests, and most of the
-docs, to that design. I reviewed what it produced and sent back what was
-wrong; every decision listed above is one I can walk you through. The commit
-messages before 14 October 2026 are the assistant's too, written in a casual
-first-person style I asked for; commits it drafts now carry a `Co-Authored-By`
-line. How a change gets made now, who does what, and the rules the assistant
-works under:
+With AI coding assistance. The domain calls are mine: what each contract in
+the corpus has to exercise, the eight judgments and why each one stays with a
+person, "no citation, no field", three field states instead of a confidence
+score, and how the evaluation is scored, silence included. I worked them out in
+design notes I drafted with the help of an AI chat as the build started. The
+code, tests and docs were drafted with AI assistance to that design. I reviewed
+the output and sent back what was wrong; every decision listed above is one I
+can walk you through. All published commits list Gabriel S. as sole Git author
+and committer. On 17 December 2026 the historical `Co-Authored-By` lines were
+removed without changing trees or dates; [PROVENANCE.md](PROVENANCE.md) records
+that rewrite. How a change gets made now, who does what, and the rules the
+assistant works under:
 [HOW_I_WORK.md](https://github.com/gabriel-fin-arch/gabriel-fin-arch/blob/main/HOW_I_WORK.md).
 
 ## License
